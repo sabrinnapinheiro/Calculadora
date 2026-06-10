@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Permanent+Marker&display=swap');
+
+/*RESET BASICO*/
+
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    background: #eb237a;
+    background: radial-gradient(circle, rgba(235, 35, 122, 1) 0%, rgba(230, 233, 245, 1) 100%);
+    font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    height: 100vh;
+    /*viewort height - tamanho da tela */
+    display: flex;
+    /*ativa o display flexbox*/
+    justify-content: center;
+    align-items: center;
+}
+
+/*caixa da calculadora*/
+.calculadora {
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    /*tamanho da calculadora*/
+    gap: 20px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px;
+}
+
+#tela {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e2c5d2;
+    color: #333;
+    text-align: right;
+    box-shadow: inset 0 2px 4px;
+}
+
+/*container dos botoes*/
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+/*estilo de cada linha*/
+.linha-botoes {
+    display: flex;
+    gap: 15px;
+}
+
+/*estilo padrão de todos os botões*/
+
+button {
+    flex: 1;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #d49eb7;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0px 4px 8px #383737;
+    font-family: "Rubik Storm", system-ui;
+}
+
+/*efeito passar o mouse*/
+button:hover {
+    background-color: #e2c5d2;
+    transform: translateY(-2px);
+}
+
+/*quando o botao estiver ativado*/
+button:active {
+    transform: scale(0.90);
+}
+
+.operador {
+    background-color: #d45c90;
+    color: aliceblue;
+}
+
+.operador:hover {
+    background-color: #d49eb7;
+}
+
+.botao-limpar {
+    background-color: #d45c90;
+    color: aliceblue;
+}
+
+.botao-limpar:hover {
+    background-color: #d49eb7;
+}
+
+/*botao igual*/
+.botao-igual {
+    background-color: #d45c90;
+    color: aliceblue;
+}
+
+/*botao zero*/
+.botao-zero {
+    flex: 2;
+}
